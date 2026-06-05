@@ -1,1 +1,7 @@
-这是一个文本文件
+git add 将文件加入暂存区，git add *.xx 将所有xx类型的文件加入暂存区，git add . 将所有文件加入暂存区
+
+git commit 将暂存区文件提交
+
+git status 查看仓库状态
+
+git log 查看历史提交记录
