@@ -1,0 +1,7 @@
+git diff 比较工作区和暂存区直接的差异，可以查看哪些文件还没有添加
+
+git diff HEAD 比较工作区和版本库的差异
+
+git diff --cached 比较暂存区和版本库的差异
+
+git diff HEAD~ HEAD 比较当前版本和上一版本的差异，最常用
